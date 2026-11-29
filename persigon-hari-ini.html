@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persigon Hari Ini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <h1>PERSIGON</h1>
+            <p>Achievement & Activity Archive</p>
+        </div>
+
+        <nav>
+    <a href="index.html">Home</a>
+    <a href="wall-of-champions.html">Wall of Champions</a>
+    <a href="persigon-hari-ini.html" class="active">Persigon Hari Ini</a>
+    <a href="about.html">About</a>
+</nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">ACTIVITIES & UPDATES</p>
+            <h1>Persigon Hari Ini</h1>
+            <p>
+                A closer look at Persigon's latest activities
+                and upcoming events.
+            </p>
+        </section>
+
+       
+<section class="today-section">
+    <div class="section-heading">
+        <p class="eyebrow">WHAT'S NEXT</p>
+        <h2>Upcoming Events</h2>
+        <p>What's coming up at Persigon.</p>
+    </div>
+
+    <div class="event-grid" id="upcomingEventsGrid">
+        <p class="no-results" id="noUpcomingEvents">
+            No upcoming events at the moment.
+        </p>
+    </div>
+</section>
+
+
+        <section class="today-section">
+            <div class="section-heading">
+                <p class="eyebrow">RECENT UPDATES</p>
+                <h2>Latest Activities</h2>
+                <p>A collection of Persigon's recent activities.</p>
+            </div>
+
+            
+<div class="activity-grid" id="latestActivities">
+    <p class="no-results" id="noLatestActivities">
+        No recent activities yet.
+    </p>
+</div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Persigon Archive. All rights reserved.</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="events.js"></script>
+</body>
+</html>

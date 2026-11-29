@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievement Archive | Persigon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <h1>PERSIGON</h1>
+            <p>Achievement & Activity Archive</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="wall-of-champions.html">Wall of Champions</a>
+            <a href="persigon-hari-ini.html">Persigon Hari Ini</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <p class="eyebrow">PERSIGON HISTORY</p>
+            <h1>Achievement Archive</h1>
+            <p>
+                A collection of Persigon's achievements
+                throughout the years.
+            </p>
+        </section>
+
+        <section class="archive-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">PAST ACHIEVEMENTS</p>
+                <h2>Our Achievement Records</h2>
+                <p>
+                    Menelusuri kembali setiap pencapaian
+                    yang telah menjadi bagian dari perjalanan Persigon.
+                </p>
+            </div>
+
+            <div class="archive-filters">
+
+    <select id="archiveAgeFilter">
+        <option value="all">All Age Groups</option>
+        <option value="U-7">U-7</option>
+        <option value="U-8">U-8</option>
+        <option value="U-9">U-9</option>
+        <option value="U-10">U-10</option>
+        <option value="U-11">U-11</option>
+        <option value="U-12">U-12</option>
+        <option value="U-13">U-13</option>
+        <option value="U-14">U-14</option>
+        <option value="U-15">U-15</option>
+        <option value="U-16">U-16</option>
+        <option value="U-17">U-17</option>
+    </select>
+
+    <select id="archiveYearFilter">
+        <option value="all">All Years</option>
+    </select>
+
+</div>
+
+            <div class="achievement-grid" id="archiveGrid">
+
+    <div class="archive-empty" id="archiveEmpty">
+        <span>🏆</span>
+        <h3>Belum Ada Arsip Prestasi</h3>
+        <p>
+            Dokumentasi prestasi dari periode sebelumnya
+            akan ditampilkan di halaman ini.
+        </p>
+    </div>
+
+</div>
+
+        </section>
+        <section class="archive-link-section">
+    <p class="eyebrow">LATEST ACHIEVEMENTS</p>
+    <h2>See What's New</h2>
+    <p>
+        Explore Persigon's achievements from the past 12 months.
+    </p>
+
+    <a href="wall-of-champions.html" class="archive-button">
+        Back to Wall of Champions →
+    </a>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Persigon Archive. All rights reserved.</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="achievements.js"></script>
+<script src="archive.js"></script>
+</body>
+</html>

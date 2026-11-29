@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wall of Champions | Persigon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="wall-champions-page">
+
+    <header>
+        <div class="brand">
+            <h1>PERSIGON</h1>
+            <p>Achievement & Activity Archive</p>
+        </div>
+
+       <nav>
+    <a href="index.html">Home</a>
+    <a href="wall-of-champions.html" class="active">Wall of Champions</a>
+    <a href="persigon-hari-ini.html">Persigon Hari Ini</a>
+    <a href="about.html">About</a>
+</nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h2>Wall of <span>Champions</span></h2>
+            <p>
+                Every achievement deserves to be remembered.
+                Celebrating the journey and accomplishments of Persigon.
+            </p>
+        </section>
+
+        <section>
+    <h2 class="section-title">Our Achievements</h2>
+    <p class="period">
+        Achievement Highlights — Rolling 12 Months
+    </p>
+
+    <div class="filter-container">
+
+        <div class="filter-group">
+            <label for="ageFilter">Kelompok Usia</label>
+            <select id="ageFilter">
+                <option value="all">Semua Usia</option>
+                <option value="U-10">U-10</option>
+                <option value="U-12">U-12</option>
+                <option value="U-14">U-14</option>
+                <option value="U-16">U-16</option>
+                <option value="U-17">U-17</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label for="awardFilter">Jenis Penghargaan</label>
+            <select id="awardFilter">
+                <option value="all">Semua Penghargaan</option>
+                <option value="champion">Juara 1</option>
+                <option value="runner-up">Juara 2</option>
+                <option value="third-place">Juara 3</option>
+                <option value="individual">Penghargaan Individu</option>
+            </select>
+        </div>
+
+    </div>
+
+ <div class="achievement-carousel">
+
+    <button
+        type="button"
+        class="carousel-arrow"
+        id="prevAchievement"
+        aria-label="Previous achievement">
+        &#10094;
+    </button>
+
+    <div class="achievement-viewport">
+        <div class="achievement-grid" id="achievementGrid">
+            <p id="noResults" class="no-results" style="display: none;">
+                No achievements found.
+            </p>
+        </div>
+    </div>
+
+    <button
+        type="button"
+        class="carousel-arrow"
+        id="nextAchievement"
+        aria-label="Next achievement">
+        &#10095;
+    </button>
+
+</div>
+
+<div class="carousel-footer">
+    <span id="carouselIndicator">0 / 0</span>
+    <span>Persigon Achievement Collection</span>
+</div>
+
+</section>
+
+        </section>
+        <section class="archive-link-section">
+    <p class="eyebrow">LOOKING BACK</p>
+    <h2>Explore Past Achievements</h2>
+    <p>
+        Discover Persigon's achievements from previous years.
+    </p>
+
+    <a href="achievement-archive.html" class="archive-button">
+        Visit Achievement Archive →
+    </a>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Persigon Archive. All rights reserved.</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="achievements.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

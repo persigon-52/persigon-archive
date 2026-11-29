@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Persigon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<section id="adminLogin" class="admin-form-section">
+    <div class="section-heading">
+        <p class="eyebrow">PRIVATE ACCESS</p>
+        <h2>Admin Login</h2>
+        <p>Sign in to manage Persigon Archive.</p>
+    </div>
+
+    <form id="loginForm">
+        <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter admin email"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter password"
+                required>
+        </div>
+
+        <button type="submit">Sign In</button>
+        <p id="loginMessage"></p>
+    </form>
+</section>
+ <!-- ADMIN DASHBOARD -->
+    <div id="adminPanel" hidden>
+    <header>
+        <div class="brand">
+            <h1>PERSIGON</h1>
+            <p>Admin Dashboard</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">MANAGEMENT PANEL</p>
+            <h1>Admin Dashboard</h1>
+            <p>
+                Manage Persigon's achievements
+                and activity records.
+            </p>
+        </section>
+
+
+<section class="admin-form-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">NEW RECORD</p>
+        <h2>Add New Achievement</h2>
+        <p>Enter the details of a Persigon achievement.</p>
+    </div>
+
+    <form id="achievementForm">
+
+        <div class="form-group">
+            <label for="tournament">Tournament Name</label>
+            <input type="text" id="tournament"
+                placeholder="Enter tournament name" required>
+        </div>
+
+        <div class="form-row">
+
+            <div class="form-group">
+                <label for="ageGroup">Age Group</label>
+                <select id="ageGroup" required>
+                    <option value="">Select age group</option>
+                    <option>U-7</option>
+                    <option>U-8</option>
+                    <option>U-9</option>
+                    <option>U-10</option>
+                    <option>U-11</option>
+                    <option>U-12</option>
+                    <option>U-13</option>
+                    <option>U-14</option>
+                    <option>U-15</option>
+                    <option>U-16</option>
+                    <option>U-17</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="award">Award</label>
+                <select id="award" required>
+                    <option value="">Select award</option>
+                    <option value="champion">Champion</option>
+                    <option value="runner-up">Runner-up</option>
+                    <option value="third-place">Third Place</option>
+                    <option value="individual">Individual Award</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label for="awardName">Award Name</label>
+            <input type="text" id="awardName"
+                placeholder="Example: Juara 1 / Best Player" required>
+        </div>
+
+        <div class="form-row">
+
+            <div class="form-group">
+                <label for="date">Competition Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="location">Location</label>
+                <input type="text" id="location"
+                    placeholder="Enter location" required>
+            </div>
+
+        </div>
+
+                <div class="form-group">
+            <label for="achievementImage">Achievement Photo</label>
+            <input
+                type="file"
+                id="achievementImage"
+                accept="image/*">
+            <small>Upload a photo to document this achievement (optional).</small>
+        </div>
+
+        <div class="form-group">
+            <label for="description">Additional Notes</label>
+            <textarea id="description"
+                placeholder="Enter additional information"></textarea>
+        </div>
+
+        <button type="submit">Save Achievement</button>
+
+    </form>
+
+</section>
+
+
+        <section class="today-section">
+            <div class="section-heading">
+                <p class="eyebrow">ACHIEVEMENT MANAGEMENT</p>
+                <h2>Achievement Records</h2>
+                <p>
+                    Add and manage Persigon's achievement data.
+                </p>
+            </div>
+
+            <div class="admin-records" id="adminRecords">
+
+    <!-- Daftar prestasi akan ditampilkan di sini -->
+
+</div>
+
+        </section>
+
+<section class="admin-form-section">
+    <div class="section-heading">
+        <p class="eyebrow">EVENT MANAGEMENT</p>
+        <h2>Add Upcoming Event</h2>
+        <p>Enter the details of an upcoming Persigon event.</p>
+    </div>
+
+    <form id="eventForm">
+
+        <div class="form-group">
+            <label for="eventName">Event Name</label>
+            <input type="text" id="eventName"
+                placeholder="Enter event name" required>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+    <label for="eventDate">Event Date</label>
+    <input type="date" id="eventDate">
+    <small>Leave blank if the event date is TBA.</small>
+</div>
+
+            <div class="form-group">
+                <label for="eventAgeGroup">Age Group</label>
+                <select id="eventAgeGroup" required>
+                    <option value="">Select age group</option>
+                    <option>All Age Groups</option>
+                    <option>U-7</option>
+                    <option>U-8</option>
+                    <option>U-9</option>
+                    <option>U-10</option>
+                    <option>U-11</option>
+                    <option>U-12</option>
+                    <option>U-13</option>
+                    <option>U-14</option>
+                    <option>U-15</option>
+                    <option>U-16</option>
+                    <option>U-17</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="eventLocation">Location</label>
+            <input type="text" id="eventLocation"
+                placeholder="Enter event location" required>
+        </div>
+
+        <div class="form-group">
+            <label for="eventDescription">Additional Information</label>
+            <textarea id="eventDescription"
+                placeholder="Enter additional information"></textarea>
+        </div>
+
+        <button type="submit">Save Event</button>
+
+    </form>
+</section>
+
+<section class="today-section">
+    <div class="section-heading">
+        <p class="eyebrow">EVENT MANAGEMENT</p>
+        <h2>Event Records</h2>
+        <p>Manage upcoming Persigon events.</p>
+    </div>
+
+    <div class="admin-records" id="adminEvents">
+        <!-- Event records will appear here -->
+    </div>
+</section>
+
+    </main>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>

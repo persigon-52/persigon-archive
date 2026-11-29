@@ -1,0 +1,1573 @@
+
+/* =========================
+   PERSIGON WEBSITE
+   Main Style
+========================= */
+
+/* 1. Warna utama */
+:root {
+    --navy: #14243A;
+    --blue: #244B70;
+    --white: #FFFFFF;
+    --black: #17191D;
+    --gold: #D6AD55;
+    --light: #F4F5F7;
+}
+
+/* 2. Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light);
+    color: var(--black);
+    line-height: 1.6;
+}
+
+/* 3. Bagian header */
+header {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 24px 8%;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #D5DCE5;
+}
+
+/* 4. Bagian utama */
+main {
+    padding: 50px 8%;
+}
+
+.hero {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 60px 40px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero span {
+    color: var(--gold);
+}
+
+/* 5. Kartu informasi */
+.section-title {
+    color: var(--navy);
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid var(--gold);
+}
+
+.card h3 {
+    color: var(--blue);
+    margin-bottom: 8px;
+}
+
+/* 6. Footer */
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 22px;
+}
+
+/* 7. Tampilan HP */
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    main {
+        padding: 30px 5%;
+    }
+}
+
+/* 8. Navigation Bar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* 9. Navigasi pada layar kecil */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+/* 10. Wall of Champions */
+
+.period {
+    color: var(--blue);
+    margin-top: -12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.archive-note {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.archive-note h2 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+/* 11. Tombol pada kartu */
+.card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--blue);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    color: var(--gold);
+}
+
+/* 12. Achievement Cards */
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.achievement-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #E2E5E9;
+    border-top: 5px solid var(--gold);
+    transition: transform 0.3s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-5px);
+}
+
+.achievement-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.award-label {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.age-group {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.trophy-icon {
+    font-size: 38px;
+    margin: 25px 0 10px;
+}
+
+.achievement-card h3 {
+    color: var(--navy);
+    font-size: 24px;
+}
+
+.tournament-name {
+    color: var(--blue);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.achievement-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 1px solid #E2E5E9;
+    padding-top: 15px;
+    color: #666666;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 13. Achievement Filter */
+
+.filter-container {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 220px;
+}
+
+.filter-group label {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+.filter-group select {
+    padding: 12px;
+    border: 1px solid #D5DCE5;
+    border-radius: 7px;
+    background-color: var(--white);
+    color: var(--navy);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.search-container {
+    margin-top: 15px;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.search-container input {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 14px;
+    border: 1px solid #D5DCE5;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.search-container input:focus {
+    border-color: #244B70;
+}
+
+.no-results {
+    text-align: center;
+    color: #64748B;
+    font-size: 15px;
+    padding: 30px 10px;
+}
+
+/* PERSIGON HARI INI */
+
+.page-hero {
+    background: #14243A;
+    color: white;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.page-hero h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.page-hero p {
+    color: #D5DCE5;
+}
+
+.eyebrow {
+    color: #D6AD55;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.today-section {
+    padding: 50px 8%;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    color: #14243A;
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.event-grid,
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.event-card,
+.activity-card {
+    background: white;
+    border: 1px solid #E1E5EA;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.event-card {
+    padding: 22px;
+}
+
+.event-status {
+    display: inline-block;
+    background: #EAF1F7;
+    color: #244B70;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.event-date {
+    color: #8A929D;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+.event-card h3,
+.activity-card h3 {
+    color: #14243A;
+    margin: 10px 0;
+}
+
+.activity-visual {
+    min-height: 140px;
+    background: #244B70;
+    color: #D6AD55;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.activity-content {
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    .event-grid,
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hero h1 {
+        font-size: 29px;
+    }
+}
+
+/* PERBAIKAN HEADER PERSIGON HARI INI */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* PERBAIKAN HERO BANNER */
+
+.page-hero {
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 12px;
+}
+
+.page-hero h1 {
+    color: #D6AD55;
+}
+
+/* HERO PERSIGON HARI INI */
+
+.page-hero {
+    width: 100%;
+    max-width: 1000px;
+    box-sizing: border-box;
+    margin: 40px auto;
+    padding: 55px 40px;
+    border-radius: 12px;
+    background: #14243A;
+    text-align: center;
+}
+
+.page-hero h1 {
+    color: #D6AD55;
+    font-size: 38px;
+}
+
+.page-hero .eyebrow {
+    color: #D6AD55;
+}
+
+/* UPCOMING EVENTS - HORIZONTAL CARD */
+
+.event-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.event-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 22px;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-3px);
+}
+
+.event-date-box {
+    min-width: 76px;
+    height: 76px;
+    background: #14243A;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.event-day {
+    color: #D6AD55;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.event-month {
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.event-details h3 {
+    margin: 10px 0;
+    color: #14243A;
+}
+
+.event-details p {
+    margin: 5px 0;
+    color: #64748B;
+    font-size: 14px;
+}
+
+.event-details .event-status {
+    margin: 0;
+}
+/* LATEST ACTIVITIES */
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.activity-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #E5E7EB;
+    transition: transform 0.2s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-4px);
+}
+
+.activity-visual {
+    height: 180px;
+    background: #14243A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.activity-visual span {
+    color: #D6AD55;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.activity-content {
+    padding: 22px;
+}
+
+.activity-content h3 {
+    color: #14243A;
+    margin: 10px 0;
+}
+
+.activity-content p:last-child {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ACTIVITY VISUAL DESIGN */
+
+.activity-visual {
+    position: relative;
+    min-height: 160px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #14243A, #244B70);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.activity-visual::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(214, 173, 85, 0.35);
+    border-radius: 50%;
+    right: -35px;
+    top: -75px;
+}
+
+.activity-visual::after {
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    left: -35px;
+    bottom: -75px;
+}
+
+.activity-visual span {
+    position: relative;
+    z-index: 1;
+    color: #D6AD55;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ABOUT THIS ARCHIVE */
+
+.about-section {
+    max-width: 850px;
+    margin: 55px auto;
+}
+
+.about-section > p {
+    color: #64748B;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 18px 0;
+}
+/* KONTRIBUSI ARSIP */
+
+.contribution-section {
+    padding: 30px;
+    background: #F4F5F7;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.contribution-section .section-heading h2 {
+    color: #14243A;
+}
+/* CONTRIBUTION BANNER */
+
+.contribution-banner {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 45px;
+    box-sizing: border-box;
+    background: #14243A;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contribution-banner .eyebrow {
+    color: #D6AD55;
+}
+
+.contribution-banner h2 {
+    color: white;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.contribution-banner p:not(.eyebrow) {
+    color: #E2E8F0;
+    line-height: 1.7;
+}
+
+.contribution-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 24px;
+    background: #D6AD55;
+    color: #14243A;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+/* ACTIVE NAVIGATION */
+
+nav a.active {
+    color: #D6AD55;
+    font-weight: bold;
+}
+/* RESPONSIVE HEADER & NAVIGATION */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .brand {
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .page-hero {
+        margin: 25px auto;
+        padding: 40px 20px;
+    }
+
+    .page-hero h1 {
+        font-size: 29px;
+    }
+
+    .about-section {
+        padding: 0 20px;
+    }
+
+    .contribution-banner {
+        margin: 35px 20px;
+        padding: 30px 20px;
+    }
+
+    .contribution-banner h2 {
+        font-size: 24px;
+    }
+}
+/* ACHIEVEMENT SPOTLIGHT */
+
+.spotlight-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 45px;
+    box-sizing: border-box;
+    background: #14243A;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.spotlight-content {
+    max-width: 600px;
+}
+
+.spotlight-content .eyebrow {
+    color: #D6AD55;
+    letter-spacing: 2px;
+}
+
+.spotlight-content h2 {
+    color: white;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.spotlight-description {
+    color: #CBD5E1;
+    line-height: 1.7;
+}
+
+.spotlight-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.spotlight-info span {
+    color: #D6AD55;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.spotlight-button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #D6AD55;
+    color: #14243A;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.spotlight-decoration span {
+    font-size: 100px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .spotlight-section {
+        margin: 30px 15px;
+        padding: 30px 22px;
+    }
+
+    .spotlight-content h2 {
+        font-size: 27px;
+    }
+
+    .spotlight-decoration span {
+        font-size: 65px;
+    }
+}
+/* ACHIEVEMENT ARCHIVE */
+
+.archive-section {
+    max-width: 1100px;
+    margin: 55px auto;
+}
+
+.archive-empty {
+    margin-top: 30px;
+    padding: 55px 25px;
+    background: #F4F5F7;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.archive-empty span {
+    font-size: 45px;
+}
+
+.archive-empty h3 {
+    color: #14243A;
+    margin: 18px 0 10px;
+}
+
+.archive-empty p {
+    color: #64748B;
+    line-height: 1.7;
+}
+/* ARCHIVE NAVIGATION */
+
+.archive-link-section {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 40px 25px;
+    background: #14243A;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.archive-link-section .eyebrow {
+    color: #D6AD55;
+}
+
+.archive-link-section h2 {
+    color: white;
+    margin: 12px 0;
+}
+
+.archive-link-section p:not(.eyebrow) {
+    color: #CBD5E1;
+    line-height: 1.6;
+}
+
+.archive-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #D6AD55;
+    color: #14243A;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .archive-link-section {
+        margin: 35px 15px;
+        padding: 30px 20px;
+    }
+}
+
+/* Achievement Archive Filters */
+
+.archive-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.archive-filters select {
+    padding: 13px 18px;
+    min-width: 180px;
+    border: 1px solid #D9DEE5;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #17191D;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.archive-filters select:focus {
+    border-color: #244B70;
+    box-shadow: 0 0 0 3px rgba(36, 75, 112, 0.1);
+}
+
+/* Responsive Archive Filters */
+
+@media (max-width: 600px) {
+    .archive-filters {
+        flex-direction: column;
+    }
+
+    .archive-filters select {
+        width: 100%;
+    }
+}
+
+/* Admin Dashboard */
+
+.admin-form-section {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #FFFFFF;
+    border: 1px solid #E1E5EA;
+    border-radius: 12px;
+}
+
+.admin-form-section .section-heading {
+    margin-bottom: 30px;
+}
+
+#achievementForm {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #14243A;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D9DEE5;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #FFFFFF;
+    color: #17191D;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #244B70;
+}
+
+#achievementForm button {
+    padding: 14px 22px;
+    background: #14243A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#achievementForm button:hover {
+    background: #244B70;
+}
+
+@media (max-width: 600px) {
+    .admin-form-section {
+        padding: 22px;
+        margin: 30px 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Admin Achievement Records */
+
+.admin-records {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.admin-record-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #E1E5EA;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.admin-record-card:hover {
+    border-color: #D6AD55;
+    transform: translateY(-3px);
+}
+
+.admin-record-card h3 {
+    color: #14243A;
+    margin: 12px 0 6px;
+}
+
+.admin-record-card p {
+    margin: 5px 0;
+    color: #244B70;
+    font-weight: 600;
+}
+
+.admin-record-card small {
+    color: #777777;
+}
+
+.record-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.record-actions button {
+    padding: 9px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.edit-button {
+    background: #14243A;
+    color: #FFFFFF;
+    border: 1px solid #14243A;
+}
+
+.edit-button:hover {
+    background: #244B70;
+}
+
+.delete-button {
+    background: #FFFFFF;
+    color: #B83B3B;
+    border: 1px solid #B83B3B;
+}
+
+.delete-button:hover {
+    background: #B83B3B;
+    color: #FFFFFF;
+}
+
+@media (max-width: 700px) {
+    .admin-records {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-record-card {
+        padding: 18px;
+    }
+}
+/* Admin Form Submit Button */
+
+.admin-form-section button[type="submit"] {
+    padding: 12px 24px;
+    background: #14243A;
+    color: #FFFFFF;
+    border: 1px solid #14243A;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.admin-form-section button[type="submit"]:hover {
+    background: #244B70;
+    border-color: #244B70;
+}
+
+/* LATEST ACTIVITIES - COLOR ENHANCEMENT */
+
+.activity-card {
+    border: 1px solid #DCE3EA;
+    box-shadow: 0 4px 14px rgba(20, 36, 58, 0.06);
+}
+
+.activity-visual {
+    min-height: 160px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(214, 173, 85, 0.35), transparent 28%),
+        linear-gradient(135deg, #14243A, #244B70, #39739A);
+}
+
+.activity-card:nth-child(2) .activity-visual {
+    background:
+        radial-gradient(circle at 85% 20%, rgba(214, 173, 85, 0.35), transparent 28%),
+        linear-gradient(135deg, #26364A, #365B70, #527D88);
+}
+
+.activity-card:nth-child(3) .activity-visual {
+    background:
+        radial-gradient(circle at 85% 20%, rgba(214, 173, 85, 0.35), transparent 28%),
+        linear-gradient(135deg, #17191D, #34445A, #52677F);
+}
+
+.activity-content {
+    background: #FFFFFF;
+}
+
+.activity-content .event-date {
+    display: inline-block;
+    background: #F8F1E2;
+    color: #9B762D;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+.activity-card:hover {
+    border-color: #D6AD55;
+    box-shadow: 0 10px 24px rgba(20, 36, 58, 0.12);
+}
+
+/* COMPACT LATEST ACTIVITIES */
+
+.activity-card {
+    display: flex;
+    align-items: stretch;
+    min-height: 140px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(20, 36, 58, 0.06);
+}
+
+.activity-visual {
+    width: 105px;
+    min-width: 105px;
+    min-height: 140px;
+    height: auto;
+    padding: 10px;
+    box-sizing: border-box;
+    background: linear-gradient(145deg, #14243A, #244B70);
+}
+
+.activity-visual span {
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.activity-content {
+    flex: 1;
+    padding: 18px 20px;
+}
+
+.activity-content .event-date {
+    margin-bottom: 8px;
+}
+
+.activity-content h3 {
+    margin: 5px 0 8px;
+}
+
+.activity-content p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 500px) {
+    .activity-visual {
+        width: 78px;
+        min-width: 78px;
+    }
+
+    .activity-content {
+        padding: 14px;
+    }
+}
+
+/* =================================
+   WALL OF CHAMPIONS - PREMIUM
+================================= */
+
+.wall-champions-page .achievement-carousel {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) 48px;
+    align-items: center;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.wall-champions-page .achievement-viewport {
+    overflow: hidden;
+    border-radius: 18px;
+    background: #14243A;
+}
+
+.wall-champions-page .achievement-grid {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.wall-champions-page .achievement-card {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    width: 100%;
+    height: 320px;
+    padding: 0;
+    overflow: hidden;
+    background: #14243A;
+    color: #FFFFFF;
+    border: 1px solid rgba(214, 173, 85, 0.35);
+    border-radius: 18px;
+    animation: achievementReveal 0.6s ease;
+}
+
+.wall-champions-page .achievement-card:hover {
+    transform: none;
+}
+
+/* DOKUMENTASI */
+
+.wall-champions-page .achievement-image {
+    position: relative;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #1D3552;
+}
+
+.wall-champions-page .achievement-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(20, 36, 58, 0) 20%,
+        rgba(20, 36, 58, 0.35) 55%,
+        rgba(20, 36, 58, 0.8) 82%,
+        #14243A 100%
+    );
+    pointer-events: none;
+}
+
+.wall-champions-page .achievement-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.wall-champions-page .achievement-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background: radial-gradient(
+        circle at 35% 45%,
+        #315070 0%,
+        #1D3552 65%,
+        #14243A 100%
+    );
+    color: #D6AD55;
+}
+
+.wall-champions-page .achievement-placeholder span {
+    font-size: 76px;
+}
+
+.wall-champions-page .achievement-placeholder p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #DCE3EC;
+}
+
+/* INFORMASI */
+
+/* INFORMASI ACHIEVEMENT */
+
+.wall-champions-page .achievement-content {
+    padding: 28px 36px 28px 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    min-width: 0;
+    background: #14243A;
+}
+
+.wall-champions-page .achievement-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.wall-champions-page .award-label {
+    color: #D6AD55;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.wall-champions-page .age-group {
+    background: rgba(214, 173, 85, 0.15);
+    color: #D6AD55;
+    border: 1px solid rgba(214, 173, 85, 0.5);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.wall-champions-page .trophy-icon {
+    display: none;
+}
+
+.wall-champions-page .achievement-kicker {
+    color: #AEBBCB;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.wall-champions-page .achievement-content h3 {
+    color: #D6AD55;
+    font-size: clamp(27px, 3vw, 38px);
+    line-height: 1.1;
+    margin: 0 0 9px;
+    text-transform: uppercase;
+}
+
+.wall-champions-page .tournament-name {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 17px;
+}
+
+.wall-champions-page .achievement-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 1px solid rgba(255,255,255,0.18);
+    padding-top: 13px;
+    color: #DCE3EC;
+    font-size: 12px;
+}
+
+.wall-champions-page .achievement-description {
+    color: #AEBBCB;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 12px;
+}
+
+/* NAVIGASI */
+
+/* CAROUSEL NAVIGATION */
+
+.wall-champions-page .carousel-arrow {
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(214, 173, 85, 0.55);
+    border-radius: 50%;
+    background: rgba(20, 36, 58, 0.95);
+    color: #D6AD55;
+    font-size: 17px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.wall-champions-page .carousel-arrow:hover:not(:disabled) {
+    background: #D6AD55;
+    color: #14243A;
+    box-shadow: 0 0 16px rgba(214, 173, 85, 0.25);
+    transform: scale(1.06);
+}
+
+.wall-champions-page .carousel-arrow:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.wall-champions-page .carousel-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 66px 0;
+    color: #8492A5;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+}
+
+.wall-champions-page #carouselIndicator {
+    color: #D6AD55;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+@keyframes achievementReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .wall-champions-page .achievement-carousel {
+        grid-template-columns: 35px minmax(0, 1fr) 35px;
+        gap: 8px;
+    }
+
+    .wall-champions-page .achievement-card {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .wall-champions-page .achievement-image {
+        height: 220px;
+    }
+
+    .wall-champions-page .achievement-image::after {
+        background: linear-gradient(
+            to bottom,
+            transparent 50%,
+            rgba(20, 36, 58, 0.7) 80%,
+            #14243A 100%
+        );
+    }
+
+    .wall-champions-page .achievement-content {
+        padding: 25px;
+    }
+
+    .wall-champions-page .carousel-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .wall-champions-page .carousel-footer {
+        margin-left: 43px;
+        margin-right: 43px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wall-champions-page .achievement-image {
+        height: 180px;
+    }
+
+    .wall-champions-page .achievement-content {
+        padding: 22px 20px;
+    }
+
+    .wall-champions-page .achievement-content h3 {
+        font-size: 26px;
+    }
+
+    .wall-champions-page .carousel-footer {
+        font-size: 10px;
+    }
+}
+/* ARCHIVE PHOTO DOCUMENTATION LINK */
+
+.archive-photo-link {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    opacity: 0.75;
+    transition: opacity 0.3s ease;
+}
+
+.archive-photo-link:hover {
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
